@@ -1,5 +1,4 @@
-teste 3
-
+```
 #include <stdio.h>
 #include <gmp.h>
 #include <omp.h>
@@ -62,4 +61,4 @@ int main() {
 
     return 0;
 }
-
+```
